@@ -1,4 +1,5 @@
 //try without resources means here try block is having the resource scanner object so we didnt write any resource within it so it is called try without resources
+//so we have to close it by using scanner.close() so that memory leaks wont happen and our system resources will be fine and safe 
 import java.util.*;
 public class Main{
     public static void main(String args[]){
@@ -13,6 +14,8 @@ public class Main{
         }
         finally{
             System.out.println("This is such block which should always executed weather exception occurs or not ocurs");
+            scanner.close();
         }
+        
     }
 }
